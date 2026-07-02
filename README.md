@@ -165,10 +165,7 @@ python scripts/07_prepare_player_form_template.py
 
 `data/processed/` will hold cleaned football data from Day 2 onward.
 
-## Contributors
 
-Sohan Kadam  
-Aditya Kukreti  
 
 
 
